@@ -32,8 +32,8 @@
 </picture>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats-seven-eta-42.vercel.app/api?username=tlgms&show_icons=true&bg_color=F7F7F4&title_color=000000&text_color=333333&icon_color=12D88F&hide_border=true&border_radius=14" />
-  <img height="150" src="https://github-readme-stats-seven-eta-42.vercel.app/api/top-langs/?username=tlgms&layout=compact&bg_color=F7F7F4&title_color=000000&text_color=333333&hide_border=true&border_radius=14" />
+  <img height="150" src="https://github-readme-stats-seven-eta-42.vercel.app/api?username=siheun09&show_icons=true&bg_color=F7F7F4&title_color=000000&text_color=333333&icon_color=12D88F&hide_border=true&border_radius=14" />
+  <img height="150" src="https://github-readme-stats-seven-eta-42.vercel.app/api/top-langs/?username=siheun09&layout=compact&bg_color=F7F7F4&title_color=000000&text_color=333333&hide_border=true&border_radius=14" />
 </p>
 
 <br>
